@@ -135,6 +135,17 @@ button:disabled { opacity: 0.6; cursor: default; }
 
 .link { background: none; color: #1a5fd0; padding: 0; font: inherit; text-decoration: underline; cursor: pointer; }
 
+/* PWA */
+.topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.install-wrap { position: relative; }
+.install { padding: 8px 14px; font-size: 15px; font-weight: 600; background: #0a8f4e; }
+.install-hint {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: 240px; margin: 0;
+  background: #fff; border: 1px solid #cfd6de; border-radius: 8px; padding: 10px 12px;
+  font-size: 14px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+}
+.offline { background: #fff6d6; border-radius: 8px; padding: 10px 12px; margin: 0 0 16px; font-size: 14px; }
+
 
 
 

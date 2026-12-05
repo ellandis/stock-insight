@@ -5,6 +5,8 @@ import PriceChart from './components/PriceChart'
 import KeyStats from './components/KeyStats'
 import NewsList from './components/NewsList'
 import StrategyGuide from './components/StrategyGuide'
+import InstallButton from './components/InstallButton'
+import OfflineBanner from './components/OfflineBanner'
 
 const VIEWS = [
   ['stocks', 'Stocks'],
@@ -42,6 +44,7 @@ export default function App() {
       <main>
         <div className="topbar">
           <h1>Stock Insight</h1>
+          <div className="topbar-right">
           <nav className="tabs">
             {VIEWS.map(([id, label]) => (
                 <button
@@ -54,7 +57,10 @@ export default function App() {
                 </button>
             ))}
           </nav>
+            <InstallButton />
+          </div>
         </div>
+        <OfflineBanner />
 
         {view === 'stocks' && (
             <>
