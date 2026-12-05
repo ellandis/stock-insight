@@ -10,9 +10,15 @@
   "scripts": {
     "start": "node src/index.js",
     "dev": "node --watch src/index.js",
-    "test": "node --test"
+    "test": "node --test",
+    "bg:start": "powershell -NoProfile -ExecutionPolicy Bypass -File start-server.ps1",
+    "bg:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File stop-server.ps1",
+    "bg:restart": "npm run bg:stop && npm run bg:start",
+    "autostart:on": "powershell -NoProfile -ExecutionPolicy Bypass -File autostart.ps1 on",
+    "autostart:off": "powershell -NoProfile -ExecutionPolicy Bypass -File autostart.ps1 off"
   },
   "dependencies": {
+    "@google/genai": "^3.7.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0"

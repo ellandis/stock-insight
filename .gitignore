@@ -5,3 +5,6 @@ __pycache__/
 .venv/
 *.log
 .DS_Store
+server/server.log
+server/server-error.log
+server/server.pid
